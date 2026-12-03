@@ -5,3 +5,10 @@
 .brand-mark{background:var(--navy) url("ACBBA6C1-147D-44AA-9B53-D107C6724355.png") center/contain no-repeat;box-shadow:none;width:64px;height:64px;overflow:hidden}
 .brand-mark::before,.brand-mark::after{content:none}
 @media(max-width:760px){.brand-mark{width:48px;height:48px}}
+
+/* Compact responsive service-job photo galleries */
+.job-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;max-width:1050px;margin:28px auto 0}
+.job-gallery figure{margin:0;min-width:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--light)}
+.job-gallery img{display:block;width:100%;height:260px;object-fit:contain;background:#e9eef0}
+.job-gallery figcaption{padding:12px;font-size:14px;color:var(--muted);line-height:1.4}
+@media(max-width:800px){.job-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.job-gallery img{height:clamp(130px,43vw,220px)}.job-gallery figcaption{padding:10px;font-size:12px}}
